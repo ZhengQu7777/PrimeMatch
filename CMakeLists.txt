@@ -27,6 +27,7 @@ set(PRIME_MATCH_SOURCES
     src/comparison_algorithms.cpp
     src/protocol_executor.cpp
     src/performance_test.cpp
+    src/network_communication.cpp
 )
 
 # Header files (for IDE support)
@@ -37,6 +38,7 @@ set(PRIME_MATCH_HEADERS
     src/comparison_algorithms.hpp
     src/protocol_executor.hpp
     src/performance_test.hpp
+    src/network_communication.hpp
 )
 
 # Create library for the Prime Match implementation
@@ -58,6 +60,11 @@ target_link_libraries(prime_match_demo primematch_lib)
 # Link pthread if needed
 find_package(Threads REQUIRED)
 target_link_libraries(prime_match_demo Threads::Threads)
+
+# Platform-specific networking libraries
+if(WIN32)
+    target_link_libraries(prime_match_demo ws2_32)
+endif()
 
 # Set output directory
 set_target_properties(prime_match_demo

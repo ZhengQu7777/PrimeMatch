@@ -7,7 +7,6 @@
 
 namespace prime_match {
 
-// Core comparison algorithms (Algorithm 1 and 2 from the paper)
 class ComparisonAlgorithms {
 public:
     ComparisonAlgorithms();

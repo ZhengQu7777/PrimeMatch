@@ -9,7 +9,11 @@
       "Bash(./build/bin/prime_match_demo:*)",
       "Bash(chmod:*)",
       "Bash(build/bin/prime_match_demo:*)",
-      "Bash(./build.sh:*)"
+      "Bash(./build.sh:*)",
+      "Bash(mkdir:*)",
+      "Bash(cmake:*)",
+      "Bash(./test_network.sh:*)",
+      "Bash(./test_different_values.sh:*)"
     ],
     "deny": []
   }

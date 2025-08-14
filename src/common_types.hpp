@@ -32,6 +32,19 @@ struct AdditiveShare {
     
     AdditiveShare() = default;
     AdditiveShare(T s0, T s1) : share0(s0), share1(s1) {}
+    
+    // Operator+ for share addition
+    AdditiveShare<T> operator+(const AdditiveShare<T>& other) const {
+        return AdditiveShare<T>(
+            static_cast<T>((share0 + other.share0) % FIELD_MODULUS),
+            static_cast<T>((share1 + other.share1) % FIELD_MODULUS)
+        );
+    }
+    
+    // Get the reconstructed value
+    T reconstruct() const {
+        return static_cast<T>((share0 + share1) % FIELD_MODULUS);
+    }
 };
 
 using FieldShare = AdditiveShare<FieldElement>;
