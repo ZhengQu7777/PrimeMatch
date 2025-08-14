@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make:*)",
+      "Bash(./bin/prime_match_demo:*)",
+      "Bash(./build/bin/party_simulation:*)",
+      "Bash(rm:*)",
+      "Bash(./prime_match_demo:*)",
+      "Bash(./build/bin/prime_match_demo:*)",
+      "Bash(chmod:*)",
+      "Bash(build/bin/prime_match_demo:*)",
+      "Bash(./build.sh:*)"
+    ],
+    "deny": []
+  }
+}
