@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -I/home/qz/PrimeMatch/FilterMatch/src -g -std=gnu++17 -o CMakeFiles/filtermatch_main.dir/src/main.cpp.o -c /home/qz/PrimeMatch/FilterMatch/src/main.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/src/main.cpp"
+},
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -I/home/qz/PrimeMatch/FilterMatch/src -g -std=gnu++17 -o CMakeFiles/filtermatch_lib.dir/src/equality_algorithm.cpp.o -c /home/qz/PrimeMatch/FilterMatch/src/equality_algorithm.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/src/equality_algorithm.cpp"
+},
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -I/home/qz/PrimeMatch/FilterMatch/src -g -std=gnu++17 -o CMakeFiles/filtermatch_lib.dir/src/comparison_algorithm.cpp.o -c /home/qz/PrimeMatch/FilterMatch/src/comparison_algorithm.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/src/comparison_algorithm.cpp"
+},
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -I/home/qz/PrimeMatch/FilterMatch/src -g -std=gnu++17 -o CMakeFiles/filtermatch_lib.dir/src/protocol_executor.cpp.o -c /home/qz/PrimeMatch/FilterMatch/src/protocol_executor.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/src/protocol_executor.cpp"
+},
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -I/home/qz/PrimeMatch/FilterMatch/src -g -std=gnu++17 -o CMakeFiles/filtermatch_lib.dir/src/utils.cpp.o -c /home/qz/PrimeMatch/FilterMatch/src/utils.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/src/utils.cpp"
+},
+{
+  "directory": "/home/qz/PrimeMatch/FilterMatch/build",
+  "command": "/usr/bin/g++-10 -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -I/home/qz/PrimeMatch/FilterMatch/src -isystem /home/qz/miniconda3/include -g -std=gnu++17 -o CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o -c /home/qz/PrimeMatch/FilterMatch/test/test_algorithm.cpp",
+  "file": "/home/qz/PrimeMatch/FilterMatch/test/test_algorithm.cpp"
+}
+]

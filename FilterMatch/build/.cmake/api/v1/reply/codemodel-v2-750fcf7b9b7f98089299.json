@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "FilterMatch",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "filtermatch_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-filtermatch_lib-Debug-ffc2c980b67b09e265c1.json",
+					"name" : "filtermatch_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "filtermatch_main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-filtermatch_main-Debug-9085c8241569cb468c41.json",
+					"name" : "filtermatch_main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "run_algorithm_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-run_algorithm_tests-Debug-7d92834065c6ddbb5d36.json",
+					"name" : "run_algorithm_tests",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/qz/PrimeMatch/FilterMatch/build",
+		"source" : "/home/qz/PrimeMatch/FilterMatch"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
