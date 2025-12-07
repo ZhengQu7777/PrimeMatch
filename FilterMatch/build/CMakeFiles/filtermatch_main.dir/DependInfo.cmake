@@ -8,12 +8,12 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/qz/PrimeMatch/FilterMatch/src/main.cpp" "CMakeFiles/filtermatch_main.dir/src/main.cpp.o" "gcc" "CMakeFiles/filtermatch_main.dir/src/main.cpp.o.d"
+  "/home/qz/FilterMatch/FilterMatch/src/main.cpp" "CMakeFiles/filtermatch_main.dir/src/main.cpp.o" "gcc" "CMakeFiles/filtermatch_main.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/qz/PrimeMatch/FilterMatch/build/CMakeFiles/filtermatch_lib.dir/DependInfo.cmake"
+  "/home/qz/FilterMatch/FilterMatch/build/CMakeFiles/filtermatch_lib.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

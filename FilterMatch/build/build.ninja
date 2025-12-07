@@ -39,13 +39,13 @@ include CMakeFiles/rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
-cmake_ninja_workdir = /home/qz/PrimeMatch/FilterMatch/build/
+cmake_ninja_workdir = /home/qz/FilterMatch/FilterMatch/build/
 
 #############################################
 # Utility command for rebuild_cache
 
 build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = cd /home/qz/PrimeMatch/FilterMatch/build && /usr/local/bin/cmake --regenerate-during-build -S/home/qz/PrimeMatch/FilterMatch -B/home/qz/PrimeMatch/FilterMatch/build
+  COMMAND = cd /home/qz/FilterMatch/FilterMatch/build && /usr/local/bin/cmake --regenerate-during-build -S/home/qz/FilterMatch/FilterMatch -B/home/qz/FilterMatch/FilterMatch/build
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -61,10 +61,10 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_filtermatch_main: phony || cmake_object_order_depends_target_filtermatch_lib
 
-build CMakeFiles/filtermatch_main.dir/src/main.cpp.o: CXX_COMPILER__filtermatch_main_Debug /home/qz/PrimeMatch/FilterMatch/src/main.cpp || cmake_object_order_depends_target_filtermatch_main
+build CMakeFiles/filtermatch_main.dir/src/main.cpp.o: CXX_COMPILER__filtermatch_main_Debug /home/qz/FilterMatch/FilterMatch/src/main.cpp || cmake_object_order_depends_target_filtermatch_main
   DEP_FILE = CMakeFiles/filtermatch_main.dir/src/main.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
   OBJECT_DIR = CMakeFiles/filtermatch_main.dir
   OBJECT_FILE_DIR = CMakeFiles/filtermatch_main.dir/src
 
@@ -78,7 +78,7 @@ build CMakeFiles/filtermatch_main.dir/src/main.cpp.o: CXX_COMPILER__filtermatch_
 
 build filtermatch_main: CXX_EXECUTABLE_LINKER__filtermatch_main_Debug CMakeFiles/filtermatch_main.dir/src/main.cpp.o | libfiltermatch_lib.a /usr/local/lib/libgmp.so || libfiltermatch_lib.a
   FLAGS = -g
-  LINK_LIBRARIES = -Wl,-rpath,/usr/local/lib  libfiltermatch_lib.a  /usr/local/lib/libgmp.so
+  LINK_LIBRARIES = -Wl,-rpath,/usr/local/lib  libfiltermatch_lib.a  /usr/local/lib/libgmp.so  -lpthread
   OBJECT_DIR = CMakeFiles/filtermatch_main.dir
   POST_BUILD = :
   PRE_LINK = :
@@ -94,31 +94,31 @@ build filtermatch_main: CXX_EXECUTABLE_LINKER__filtermatch_main_Debug CMakeFiles
 
 build cmake_object_order_depends_target_filtermatch_lib: phony || CMakeFiles/filtermatch_lib.dir
 
-build CMakeFiles/filtermatch_lib.dir/src/equality_algorithm.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/PrimeMatch/FilterMatch/src/equality_algorithm.cpp || cmake_object_order_depends_target_filtermatch_lib
+build CMakeFiles/filtermatch_lib.dir/src/equality_algorithm.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/FilterMatch/FilterMatch/src/equality_algorithm.cpp || cmake_object_order_depends_target_filtermatch_lib
   DEP_FILE = CMakeFiles/filtermatch_lib.dir/src/equality_algorithm.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
   OBJECT_DIR = CMakeFiles/filtermatch_lib.dir
   OBJECT_FILE_DIR = CMakeFiles/filtermatch_lib.dir/src
 
-build CMakeFiles/filtermatch_lib.dir/src/comparison_algorithm.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/PrimeMatch/FilterMatch/src/comparison_algorithm.cpp || cmake_object_order_depends_target_filtermatch_lib
+build CMakeFiles/filtermatch_lib.dir/src/comparison_algorithm.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/FilterMatch/FilterMatch/src/comparison_algorithm.cpp || cmake_object_order_depends_target_filtermatch_lib
   DEP_FILE = CMakeFiles/filtermatch_lib.dir/src/comparison_algorithm.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
   OBJECT_DIR = CMakeFiles/filtermatch_lib.dir
   OBJECT_FILE_DIR = CMakeFiles/filtermatch_lib.dir/src
 
-build CMakeFiles/filtermatch_lib.dir/src/protocol_executor.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/PrimeMatch/FilterMatch/src/protocol_executor.cpp || cmake_object_order_depends_target_filtermatch_lib
+build CMakeFiles/filtermatch_lib.dir/src/protocol_executor.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/FilterMatch/FilterMatch/src/protocol_executor.cpp || cmake_object_order_depends_target_filtermatch_lib
   DEP_FILE = CMakeFiles/filtermatch_lib.dir/src/protocol_executor.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
   OBJECT_DIR = CMakeFiles/filtermatch_lib.dir
   OBJECT_FILE_DIR = CMakeFiles/filtermatch_lib.dir/src
 
-build CMakeFiles/filtermatch_lib.dir/src/utils.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/PrimeMatch/FilterMatch/src/utils.cpp || cmake_object_order_depends_target_filtermatch_lib
+build CMakeFiles/filtermatch_lib.dir/src/utils.cpp.o: CXX_COMPILER__filtermatch_lib_Debug /home/qz/FilterMatch/FilterMatch/src/utils.cpp || cmake_object_order_depends_target_filtermatch_lib
   DEP_FILE = CMakeFiles/filtermatch_lib.dir/src/utils.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
   OBJECT_DIR = CMakeFiles/filtermatch_lib.dir
   OBJECT_FILE_DIR = CMakeFiles/filtermatch_lib.dir/src
 
@@ -143,7 +143,7 @@ build libfiltermatch_lib.a: CXX_STATIC_LIBRARY_LINKER__filtermatch_lib_Debug CMa
 # Utility command for edit_cache
 
 build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = cd /home/qz/PrimeMatch/FilterMatch/build && /usr/local/bin/cmake-gui -S/home/qz/PrimeMatch/FilterMatch -B/home/qz/PrimeMatch/FilterMatch/build
+  COMMAND = cd /home/qz/FilterMatch/FilterMatch/build && /usr/local/bin/cmake-gui -S/home/qz/FilterMatch/FilterMatch -B/home/qz/FilterMatch/FilterMatch/build
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
@@ -159,11 +159,11 @@ build edit_cache: phony CMakeFiles/edit_cache.util
 
 build cmake_object_order_depends_target_run_algorithm_tests: phony || cmake_object_order_depends_target_filtermatch_lib
 
-build CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o: CXX_COMPILER__run_algorithm_tests_Debug /home/qz/PrimeMatch/FilterMatch/test/test_algorithm.cpp || cmake_object_order_depends_target_run_algorithm_tests
+build CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o: CXX_COMPILER__run_algorithm_tests_Debug /home/qz/FilterMatch/FilterMatch/test/test_algorithm.cpp || cmake_object_order_depends_target_run_algorithm_tests
   DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
   DEP_FILE = CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o.d
   FLAGS = -g -std=gnu++17
-  INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src -isystem /home/qz/miniconda3/include
+  INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src -isystem /home/qz/miniconda3/include
   OBJECT_DIR = CMakeFiles/run_algorithm_tests.dir
   OBJECT_FILE_DIR = CMakeFiles/run_algorithm_tests.dir/test
 
@@ -195,7 +195,7 @@ build filtermatch_lib: phony libfiltermatch_lib.a
 # =============================================================================
 
 #############################################
-# Folder: /home/qz/PrimeMatch/FilterMatch/build
+# Folder: /home/qz/FilterMatch/FilterMatch/build
 
 build all: phony filtermatch_main libfiltermatch_lib.a run_algorithm_tests
 

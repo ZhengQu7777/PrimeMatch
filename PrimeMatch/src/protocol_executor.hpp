@@ -1,6 +1,7 @@
 #pragma once
 
 #include "comparison_algorithm.hpp"
+#include "thread_pool.hpp"
 
 class ProtocolExecutorParty {
 public:
@@ -15,12 +16,12 @@ public:
         total_bytes_received_ = 0;
         total_bytes_sent_ = 0;
     }
-
+    
 private:
 
     uint64_t total_bytes_sent_;
     uint64_t total_bytes_received_;
-    
+    ThreadPool thread_pool_ = ThreadPool(std::thread::hardware_concurrency());
 };
 
 class ProtocolExecutorServer {
@@ -34,10 +35,11 @@ public:
     void reset_counters() {
         total_bytes_received_ = 0;
         total_bytes_sent_ = 0;
-    }
+    }  
 
 private:
 
     uint64_t total_bytes_sent_;
     uint64_t total_bytes_received_;
+    ThreadPool thread_pool_ = ThreadPool(std::thread::hardware_concurrency());
 };

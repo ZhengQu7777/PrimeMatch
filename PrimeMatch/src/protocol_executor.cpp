@@ -50,40 +50,53 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
 
     
     std::chrono::time_point compute_start_time = std::chrono::high_resolution_clock::now();
-    AdditiveShares shares;
-    std::vector<FieldVector> sent_shares(num_symbols), local_shares(num_symbols);
+    AdditiveShares add_shares;
+    std::vector<FieldVector> sent_add_share_vector(num_symbols), local_add_share_vector(num_symbols);
+
+    std::vector<std::future<void>> add_shares_future_vector;
+    add_shares_future_vector.reserve(num_symbols);
+
     for(int i = 0; i < num_symbols; ++i) {
-        FieldVector original_vector = int_to_field_vector(my_values[i]);
-        shares = share_field_vector(original_vector);
-        sent_shares[i] = shares.s1;
-        local_shares[i] = shares.s0;
+        add_shares_future_vector.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                FieldVector original_vector = int_to_field_vector(my_values[i]);
+                AdditiveShares add_shares = share_field_vector(original_vector);
+                sent_add_share_vector[i] = add_shares.s1;
+                local_add_share_vector[i] = add_shares.s0;
+            })
+        );
     }
+
+    for(auto& future : add_shares_future_vector) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - compute_start_time;
     std::cout << "Client " << party_id << " : Generated the additive shares" << std::endl;
 
     std::chrono::time_point comm_start_time = std::chrono::high_resolution_clock::now();
     int sent_bytes, received_bytes;
-    std::vector<FieldVector> received_shares(num_symbols);
+    std::vector<FieldVector> received_add_share_vector(num_symbols);
     if(party_id == 0) {
-        sent_bytes = send_additive_shares(my_sock, sent_shares);
+        sent_bytes = send_additive_shares(my_sock, sent_add_share_vector);
         if(sent_bytes == 0) {
             return -1;
         }
         total_bytes_sent_ += sent_bytes;
          
-        received_bytes = receive_additive_shares(my_sock, received_shares);
+        received_bytes = receive_additive_shares(my_sock, received_add_share_vector);
         if(received_bytes == 0) {
             return -1;
         }
         total_bytes_received_ += received_bytes;
     }else {
-        received_bytes = receive_additive_shares(my_sock, received_shares);
+        received_bytes = receive_additive_shares(my_sock, received_add_share_vector);
         if(received_bytes == 0) {
             return -1;
         }
         total_bytes_received_ += received_bytes;
 
-        sent_bytes = send_additive_shares(my_sock, sent_shares);
+        sent_bytes = send_additive_shares(my_sock, sent_add_share_vector);
         if(sent_bytes == 0) {
             return -1;
         }
@@ -98,14 +111,26 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
     
 
     compute_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<InitialResult> initial_results(num_symbols);   
+    std::vector<std::future<void>> initial_results_vector_futures;
+    initial_results_vector_futures.reserve(num_symbols);
+
+    std::vector<InitialResult> initial_results_vector(num_symbols);   
     for(int i = 0; i < num_symbols; ++i) {
-        if(party_id == 0) {
-            initial_results[i] = comparison_algorithm_.comparison_initial0(local_shares[i], received_shares[i]);
-        }else {
-            initial_results[i] = comparison_algorithm_.comparison_initial1(received_shares[i], local_shares[i]);
-        }
+        initial_results_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                if(party_id == 0) {
+                    initial_results_vector[i] = comparison_algorithm_.comparison_initial0(local_add_share_vector[i], received_add_share_vector[i]);
+                }else {
+                    initial_results_vector[i] = comparison_algorithm_.comparison_initial1(received_add_share_vector[i], local_add_share_vector[i]);
+                }
+            })
+        );
     }
+
+    for(auto& future : initial_results_vector_futures) {
+        future.get();
+    }
+    
     computation_duration += std::chrono::high_resolution_clock::now() - compute_start_time;
     std::cout << "Clients" << party_id << " : Generated the Initial Results " << std::endl;
 
@@ -129,7 +154,9 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
     sent_bytes = send(my_sock, &party_id, sizeof(int), 0);
     total_bytes_sent_ += sent_bytes;
 
-    sent_bytes = send_initial_results(my_sock, initial_results);
+
+    // sending the computed initial result of comparison algorithm to the server
+    sent_bytes = send_initial_results(my_sock, initial_results_vector);
     total_bytes_sent_ += sent_bytes;
 
     std::vector<uint8_t> results(num_symbols); 
@@ -207,14 +234,14 @@ int ProtocolExecutorServer::execute_server_computation(const char* server_ip, in
     }
     std::cout << "Server : Received the clients' ids " << std::endl;
 
-    std::vector<InitialResult> initial_results0(num_symbols), initial_results1(num_symbols);
-    received_bytes = receive_initial_results(client_sock0, initial_results0);
+    std::vector<InitialResult> initial_results_vector0(num_symbols), initial_results_vector1(num_symbols);
+    received_bytes = receive_initial_results(client_sock0, initial_results_vector0);
     if(received_bytes == 0) {
         return -1;
     }
     total_bytes_received_ += received_bytes;
 
-    received_bytes = receive_initial_results(client_sock1, initial_results1);
+    received_bytes = receive_initial_results(client_sock1, initial_results_vector1);
     if(received_bytes == 0) {
         return -1;
     }
@@ -225,26 +252,39 @@ int ProtocolExecutorServer::execute_server_computation(const char* server_ip, in
 
     // compute the final results
     std::chrono::time_point compute_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<uint8_t> final_results0(num_symbols), final_results1(num_symbols);
+    std::vector<std::future<void>> final_results_vector_futures;
+
+    final_results_vector_futures.reserve(num_symbols);
+
+    std::vector<uint8_t> final_result_vector0(num_symbols), final_result_vector1(num_symbols);
     for(int i = 0; i < num_symbols; ++i) {
-        FieldVector d0_reconstructed = reconstruct_field_vector(initial_results0[i].d0, initial_results1[i].d0);
-        FieldVector d1_reconstructed = reconstruct_field_vector(initial_results0[i].d1, initial_results1[i].d1);
-        FinalResult final_result = comparison_algorithm_.comparison_final(d0_reconstructed, d1_reconstructed);
-        final_results0[i] = final_result.b0;
-        final_results1[i] = final_result.b1;
+        final_results_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                FieldVector d0_reconstructed = reconstruct_field_vector(initial_results_vector0[i].d0, initial_results_vector1[i].d0);
+                FieldVector d1_reconstructed = reconstruct_field_vector(initial_results_vector0[i].d1, initial_results_vector1[i].d1);
+                FinalResult final_results = comparison_algorithm_.comparison_final(d0_reconstructed, d1_reconstructed);
+                final_result_vector0[i] = final_results.b0;
+                final_result_vector1[i] = final_results.b1;
+            })
+        );
     }
+
+    for(auto& future : final_results_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - compute_start_time;
 
 
     // send the final results from two clients
     comm_start_time = std::chrono::high_resolution_clock::now();
-    int sent_bytes = send_final_results(client_sock0, final_results0);
+    int sent_bytes = send_final_results(client_sock0, final_result_vector0);
     if(sent_bytes == 0) {
         return -1;
     }
     total_bytes_sent_ += sent_bytes;
 
-    sent_bytes = send_final_results(client_sock1, final_results1);
+    sent_bytes = send_final_results(client_sock1, final_result_vector1);
     if(sent_bytes == 0) {
         return -1;
     }

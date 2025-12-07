@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfiltermatch_lib.a CMakeFiles/filtermatch_lib.dir/src/equality_algorithm.cpp.o CMakeFiles/filtermatch_lib.dir/src/comparison_algorithm.cpp.o CMakeFiles/filtermatch_lib.dir/src/protocol_executor.cpp.o CMakeFiles/filtermatch_lib.dir/src/utils.cpp.o
+/usr/bin/ranlib libfiltermatch_lib.a

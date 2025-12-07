@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src
+CXX_INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src
 
 CXX_FLAGS = -std=gnu++17
 

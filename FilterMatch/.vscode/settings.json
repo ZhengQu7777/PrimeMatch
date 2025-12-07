@@ -79,6 +79,11 @@
         "__split_buffer": "cpp",
         "__tree": "cpp",
         "queue": "cpp",
-        "string_span": "cpp"
+        "string_span": "cpp",
+        "future": "cpp",
+        "random": "cpp",
+        "__bit_reference": "cpp",
+        "__bits": "cpp",
+        "__verbose_abort": "cpp"
     }
 }

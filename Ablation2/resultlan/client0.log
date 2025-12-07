@@ -1,0 +1,1515 @@
+Client 0: Now ready for execute 1000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 1/10).
+Client 0: Now ready for execute 1000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 2/10).
+Client 0: Now ready for execute 1000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 3/10).
+Client 0: Now ready for execute 1000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 4/10).
+Client 0: Now ready for execute 1000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 5/10).
+Client 0: Now ready for execute 1000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 6/10).
+Client 0: Now ready for execute 1000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 7/10).
+Client 0: Now ready for execute 1000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 8/10).
+Client 0: Now ready for execute 1000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 9/10).
+Client 0: Now ready for execute 1000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 1000 symbols completed (run 10/10).
+Client 0: Now ready for execute 2000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 1/10).
+Client 0: Now ready for execute 2000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 2/10).
+Client 0: Now ready for execute 2000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 3/10).
+Client 0: Now ready for execute 2000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 4/10).
+Client 0: Now ready for execute 2000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 5/10).
+Client 0: Now ready for execute 2000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 6/10).
+Client 0: Now ready for execute 2000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 7/10).
+Client 0: Now ready for execute 2000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 8/10).
+Client 0: Now ready for execute 2000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 9/10).
+Client 0: Now ready for execute 2000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 2000 symbols completed (run 10/10).
+Client 0: Now ready for execute 3000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 1/10).
+Client 0: Now ready for execute 3000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 2/10).
+Client 0: Now ready for execute 3000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 3/10).
+Client 0: Now ready for execute 3000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 4/10).
+Client 0: Now ready for execute 3000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 5/10).
+Client 0: Now ready for execute 3000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 6/10).
+Client 0: Now ready for execute 3000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 7/10).
+Client 0: Now ready for execute 3000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 8/10).
+Client 0: Now ready for execute 3000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 9/10).
+Client 0: Now ready for execute 3000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 3000 symbols completed (run 10/10).
+Client 0: Now ready for execute 4000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 1/10).
+Client 0: Now ready for execute 4000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 2/10).
+Client 0: Now ready for execute 4000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 3/10).
+Client 0: Now ready for execute 4000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 4/10).
+Client 0: Now ready for execute 4000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 5/10).
+Client 0: Now ready for execute 4000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 6/10).
+Client 0: Now ready for execute 4000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 7/10).
+Client 0: Now ready for execute 4000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 8/10).
+Client 0: Now ready for execute 4000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 9/10).
+Client 0: Now ready for execute 4000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 4000 symbols completed (run 10/10).
+Client 0: Now ready for execute 5000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 1/10).
+Client 0: Now ready for execute 5000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 2/10).
+Client 0: Now ready for execute 5000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 3/10).
+Client 0: Now ready for execute 5000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 4/10).
+Client 0: Now ready for execute 5000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 5/10).
+Client 0: Now ready for execute 5000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 6/10).
+Client 0: Now ready for execute 5000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 7/10).
+Client 0: Now ready for execute 5000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 8/10).
+Client 0: Now ready for execute 5000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 9/10).
+Client 0: Now ready for execute 5000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 5000 symbols completed (run 10/10).
+Client 0: Now ready for execute 6000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 1/10).
+Client 0: Now ready for execute 6000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 2/10).
+Client 0: Now ready for execute 6000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 3/10).
+Client 0: Now ready for execute 6000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 4/10).
+Client 0: Now ready for execute 6000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 5/10).
+Client 0: Now ready for execute 6000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 6/10).
+Client 0: Now ready for execute 6000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 7/10).
+Client 0: Now ready for execute 6000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 8/10).
+Client 0: Now ready for execute 6000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 9/10).
+Client 0: Now ready for execute 6000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 6000 symbols completed (run 10/10).
+Client 0: Now ready for execute 7000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 1/10).
+Client 0: Now ready for execute 7000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 2/10).
+Client 0: Now ready for execute 7000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 3/10).
+Client 0: Now ready for execute 7000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 4/10).
+Client 0: Now ready for execute 7000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 5/10).
+Client 0: Now ready for execute 7000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 6/10).
+Client 0: Now ready for execute 7000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 7/10).
+Client 0: Now ready for execute 7000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 8/10).
+Client 0: Now ready for execute 7000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 9/10).
+Client 0: Now ready for execute 7000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 7000 symbols completed (run 10/10).
+Client 0: Now ready for execute 8000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 1/10).
+Client 0: Now ready for execute 8000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 2/10).
+Client 0: Now ready for execute 8000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 3/10).
+Client 0: Now ready for execute 8000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 4/10).
+Client 0: Now ready for execute 8000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 5/10).
+Client 0: Now ready for execute 8000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 6/10).
+Client 0: Now ready for execute 8000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 7/10).
+Client 0: Now ready for execute 8000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 8/10).
+Client 0: Now ready for execute 8000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 9/10).
+Client 0: Now ready for execute 8000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 8000 symbols completed (run 10/10).
+Client 0: Now ready for execute 9000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 1/10).
+Client 0: Now ready for execute 9000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 2/10).
+Client 0: Now ready for execute 9000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 3/10).
+Client 0: Now ready for execute 9000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 4/10).
+Client 0: Now ready for execute 9000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 5/10).
+Client 0: Now ready for execute 9000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 6/10).
+Client 0: Now ready for execute 9000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 7/10).
+Client 0: Now ready for execute 9000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 8/10).
+Client 0: Now ready for execute 9000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 9/10).
+Client 0: Now ready for execute 9000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 9000 symbols completed (run 10/10).
+Client 0: Now ready for execute 10000 symbols (run 1/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 1/10).
+Client 0: Now ready for execute 10000 symbols (run 2/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 2/10).
+Client 0: Now ready for execute 10000 symbols (run 3/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 3/10).
+Client 0: Now ready for execute 10000 symbols (run 4/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 4/10).
+Client 0: Now ready for execute 10000 symbols (run 5/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 5/10).
+Client 0: Now ready for execute 10000 symbols (run 6/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 6/10).
+Client 0: Now ready for execute 10000 symbols (run 7/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 7/10).
+Client 0: Now ready for execute 10000 symbols (run 8/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 8/10).
+Client 0: Now ready for execute 10000 symbols (run 9/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 9/10).
+Client 0: Now ready for execute 10000 symbols (run 10/10) 
+Client 0 : Connecting to client 1 on 127.0.0.1 : 8080
+Client 0 : Succeeded to connect to client 1 on 127.0.0.1 : 8080
+Client 0 : Generated the boolean shares
+Client 0 : Sent and received the boolean shares with the other client
+Client 0 : Generated the initial results of equality test
+Client0 : Connecting to 127.0.0.1:8081
+Client0 : Succeeded to connect to server on 127.0.0.1:8081
+Client0 : Sent the initial results of equality test to server on 127.0.0.1:8081
+Client0 : Receive the final results of equality test from server on 127.0.0.1:8081
+Client 0 : Generated the additive shares
+Client 0 : Sent and received the additive shares with the other client
+Client 0 : Generated the initial results of minimum comparison
+Client0 : Send the initial results of minimum comparison from server on 127.0.0.1:8081
+Client 0: 10000 symbols completed (run 10/10).
+ Final performance report for client 0:
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Symbols        Socket (ms)         Compute (ms)        Comm (ms)           Total Time (ms)     Total Sent (KB)     Total Rcvd (KB)     
+------------------------------------------------------------------------------------------------------------------------------------------------------
+1000           78.92               37.85               240.17              357.24              84.38               29.98               
+2000           80.36               50.09               220.42              351.15              92.20               34.86               
+3000           79.45               62.22               234.06              376.00              100.01              39.75               
+4000           81.37               75.57               238.02              395.26              107.82              44.63               
+5000           80.81               90.31               240.80              412.20              115.63              49.51               
+6000           78.37               101.94              246.63              427.43              123.45              54.39               
+7000           82.64               113.01              256.81              452.76              131.26              59.28               
+8000           75.98               122.56              264.91              463.78              139.07              64.16               
+9000           80.43               134.90              271.28              486.90              146.88              69.04               
+10000          80.67               148.08              280.79              509.82              154.70              73.93               
+------------------------------------------------------------------------------------------------------------------------------------------------------

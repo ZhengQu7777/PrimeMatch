@@ -5,6 +5,8 @@ project(PrimeMatch)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+find_package(Threads REQUIRED)
+
 # find_package(GMP MODULE REQUIRED)
 
 find_path(GMP_INCLUDE_DIRS gmp.h)
@@ -27,7 +29,7 @@ target_include_directories(primematch_lib PUBLIC src)
 add_executable(primematch_main src/main.cpp)
 
 
-target_link_libraries(primematch_main PRIVATE primematch_lib)
+target_link_libraries(primematch_main PRIVATE primematch_lib Threads::Threads)
 
 find_package(GTest REQUIRED)
 

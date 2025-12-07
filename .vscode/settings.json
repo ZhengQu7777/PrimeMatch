@@ -86,7 +86,8 @@
         "queue": "cpp",
         "set": "cpp",
         "unordered_set": "cpp",
-        "string_span": "cpp"
+        "string_span": "cpp",
+        "pointers": "cpp"
     },
-    "cmake.sourceDirectory": "/home/qz/PrimeMatch/PrimeMatch"
+    "cmake.sourceDirectory": "/home/qz/FilterMatch/PrimeMatch"
 }

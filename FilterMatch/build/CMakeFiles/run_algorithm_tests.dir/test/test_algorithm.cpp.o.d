@@ -1,5 +1,5 @@
 CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o: \
- /home/qz/PrimeMatch/FilterMatch/test/test_algorithm.cpp \
+ /home/qz/FilterMatch/FilterMatch/test/test_algorithm.cpp \
  /usr/include/stdc-predef.h /home/qz/miniconda3/include/gtest/gtest.h \
  /usr/include/c++/11/cstddef \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
@@ -260,8 +260,8 @@ CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o: \
  /home/qz/miniconda3/include/gtest/gtest_prod.h \
  /home/qz/miniconda3/include/gtest/gtest-typed-test.h \
  /home/qz/miniconda3/include/gtest/gtest_pred_impl.h \
- /home/qz/PrimeMatch/FilterMatch/src/utils.hpp \
- /home/qz/PrimeMatch/FilterMatch/src/common_types.hpp \
+ /home/qz/FilterMatch/FilterMatch/src/utils.hpp \
+ /home/qz/FilterMatch/FilterMatch/src/common_types.hpp \
  /usr/include/c++/11/random /usr/include/c++/11/cmath /usr/include/math.h \
  /usr/include/x86_64-linux-gnu/bits/math-vector.h \
  /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
@@ -310,5 +310,5 @@ CMakeFiles/run_algorithm_tests.dir/test/test_algorithm.cpp.o: \
  /usr/include/asm-generic/sockios.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_osockaddr.h \
  /usr/include/netinet/in.h /usr/include/x86_64-linux-gnu/bits/in.h \
- /home/qz/PrimeMatch/FilterMatch/src/comparison_algorithm.hpp \
- /home/qz/PrimeMatch/FilterMatch/src/equality_algorithm.hpp
+ /home/qz/FilterMatch/FilterMatch/src/comparison_algorithm.hpp \
+ /home/qz/FilterMatch/FilterMatch/src/equality_algorithm.hpp

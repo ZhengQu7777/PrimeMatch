@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DGTEST_LINKED_AS_SHARED_LIBRARY=1
 
-CXX_INCLUDES = -I/home/qz/PrimeMatch/FilterMatch/src -isystem /home/qz/miniconda3/include
+CXX_INCLUDES = -I/home/qz/FilterMatch/FilterMatch/src -isystem /home/qz/miniconda3/include
 
 CXX_FLAGS = -std=gnu++17
 

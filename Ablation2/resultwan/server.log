@@ -1,0 +1,915 @@
+Server : Now ready for execute 1000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 1/10)
+Server : Now ready for execute 1000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 2/10)
+Server : Now ready for execute 1000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 3/10)
+Server : Now ready for execute 1000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 4/10)
+Server : Now ready for execute 1000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 5/10)
+Server : Now ready for execute 1000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 6/10)
+Server : Now ready for execute 1000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 7/10)
+Server : Now ready for execute 1000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 8/10)
+Server : Now ready for execute 1000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 9/10)
+Server : Now ready for execute 1000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 1000 symbols completed (run 10/10)
+Server : Now ready for execute 2000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 1/10)
+Server : Now ready for execute 2000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 2/10)
+Server : Now ready for execute 2000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 3/10)
+Server : Now ready for execute 2000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 4/10)
+Server : Now ready for execute 2000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 5/10)
+Server : Now ready for execute 2000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 6/10)
+Server : Now ready for execute 2000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 7/10)
+Server : Now ready for execute 2000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 8/10)
+Server : Now ready for execute 2000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 9/10)
+Server : Now ready for execute 2000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 2000 symbols completed (run 10/10)
+Server : Now ready for execute 3000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 1/10)
+Server : Now ready for execute 3000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 2/10)
+Server : Now ready for execute 3000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 3/10)
+Server : Now ready for execute 3000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 4/10)
+Server : Now ready for execute 3000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 5/10)
+Server : Now ready for execute 3000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 6/10)
+Server : Now ready for execute 3000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 7/10)
+Server : Now ready for execute 3000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 8/10)
+Server : Now ready for execute 3000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 9/10)
+Server : Now ready for execute 3000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 3000 symbols completed (run 10/10)
+Server : Now ready for execute 4000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 1/10)
+Server : Now ready for execute 4000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 2/10)
+Server : Now ready for execute 4000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 3/10)
+Server : Now ready for execute 4000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 4/10)
+Server : Now ready for execute 4000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 5/10)
+Server : Now ready for execute 4000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 6/10)
+Server : Now ready for execute 4000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 7/10)
+Server : Now ready for execute 4000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 8/10)
+Server : Now ready for execute 4000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 9/10)
+Server : Now ready for execute 4000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 4000 symbols completed (run 10/10)
+Server : Now ready for execute 5000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 1/10)
+Server : Now ready for execute 5000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 2/10)
+Server : Now ready for execute 5000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 3/10)
+Server : Now ready for execute 5000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 4/10)
+Server : Now ready for execute 5000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 5/10)
+Server : Now ready for execute 5000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 6/10)
+Server : Now ready for execute 5000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 7/10)
+Server : Now ready for execute 5000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 8/10)
+Server : Now ready for execute 5000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 9/10)
+Server : Now ready for execute 5000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 5000 symbols completed (run 10/10)
+Server : Now ready for execute 6000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 1/10)
+Server : Now ready for execute 6000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 2/10)
+Server : Now ready for execute 6000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 3/10)
+Server : Now ready for execute 6000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 4/10)
+Server : Now ready for execute 6000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 5/10)
+Server : Now ready for execute 6000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 6/10)
+Server : Now ready for execute 6000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 7/10)
+Server : Now ready for execute 6000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 8/10)
+Server : Now ready for execute 6000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 9/10)
+Server : Now ready for execute 6000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 6000 symbols completed (run 10/10)
+Server : Now ready for execute 7000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 1/10)
+Server : Now ready for execute 7000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 2/10)
+Server : Now ready for execute 7000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 3/10)
+Server : Now ready for execute 7000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 4/10)
+Server : Now ready for execute 7000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 5/10)
+Server : Now ready for execute 7000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 6/10)
+Server : Now ready for execute 7000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 7/10)
+Server : Now ready for execute 7000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 8/10)
+Server : Now ready for execute 7000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 9/10)
+Server : Now ready for execute 7000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 7000 symbols completed (run 10/10)
+Server : Now ready for execute 8000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 1/10)
+Server : Now ready for execute 8000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 2/10)
+Server : Now ready for execute 8000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 3/10)
+Server : Now ready for execute 8000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 4/10)
+Server : Now ready for execute 8000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 5/10)
+Server : Now ready for execute 8000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 6/10)
+Server : Now ready for execute 8000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 7/10)
+Server : Now ready for execute 8000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 8/10)
+Server : Now ready for execute 8000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 9/10)
+Server : Now ready for execute 8000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 8000 symbols completed (run 10/10)
+Server : Now ready for execute 9000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 1/10)
+Server : Now ready for execute 9000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 2/10)
+Server : Now ready for execute 9000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 3/10)
+Server : Now ready for execute 9000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 4/10)
+Server : Now ready for execute 9000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 5/10)
+Server : Now ready for execute 9000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 6/10)
+Server : Now ready for execute 9000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 7/10)
+Server : Now ready for execute 9000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 8/10)
+Server : Now ready for execute 9000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 9/10)
+Server : Now ready for execute 9000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 9000 symbols completed (run 10/10)
+Server : Now ready for execute 10000 symbols (run 1/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 1/10)
+Server : Now ready for execute 10000 symbols (run 2/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 2/10)
+Server : Now ready for execute 10000 symbols (run 3/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 3/10)
+Server : Now ready for execute 10000 symbols (run 4/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 4/10)
+Server : Now ready for execute 10000 symbols (run 5/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 5/10)
+Server : Now ready for execute 10000 symbols (run 6/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 6/10)
+Server : Now ready for execute 10000 symbols (run 7/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 7/10)
+Server : Now ready for execute 10000 symbols (run 8/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 8/10)
+Server : Now ready for execute 10000 symbols (run 9/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 9/10)
+Server : Now ready for execute 10000 symbols (run 10/10)
+Server : Waiting for client 0's connection 
+Server : Client 0 connected 
+Server : Waiting for client 1's connection 
+Server : Client 1 connected 
+Server : Received the clients' ids 
+Server : Received the clients' initial results
+Server : Sent the final results to clients
+Server : 10000 symbols completed (run 10/10)
+ Final performance report for server :
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Symbols        Socket (ms)         Compute (ms)        Comm (ms)           Total Time (ms)     Total Sent (KB)     Total Rcvd (KB)     
+------------------------------------------------------------------------------------------------------------------------------------------------------
+1000           203.38              10.20               141.60              355.25              2.15                110.95              
+2000           234.17              16.09               142.77              393.10              4.10                118.76              
+3000           360.31              22.41               145.56              528.34              6.05                126.57              
+4000           299.78              31.58               159.57              491.01              8.01                134.38              
+5000           325.70              37.95               146.62              510.35              9.96                142.20              
+6000           452.85              44.18               141.69              638.79              11.91               150.01              
+7000           377.68              48.97               146.15              572.88              13.87               157.82              
+8000           400.68              54.27               144.53              599.54              15.82               165.63              
+9000           439.25              61.47               150.95              651.73              17.77               173.45              
+10000          456.34              70.12               156.99              683.51              19.73               181.26              
+------------------------------------------------------------------------------------------------------------------------------------------------------

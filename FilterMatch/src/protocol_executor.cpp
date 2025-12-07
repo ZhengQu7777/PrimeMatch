@@ -1,6 +1,6 @@
 #include "protocol_executor.hpp"
 
-int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vector<uint32_t> my_value_vector, const char* receiver_ip, const char* server_ip, int client_port, int server_port, int party_id, TimingStats& stats){
+int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vector<uint32_t> my_value_vector, const char* receiver_ip, const char* server_ip, int client_port, int server_port, int party_id, TimingStats& stats, int num_interest){
     
     std::chrono::time_point total_start_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double, std::milli> socket_setup_duration(0);
@@ -50,12 +50,22 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
     // computing the boolean shares of the input values
     std::chrono::time_point computation_start_time = std::chrono::high_resolution_clock::now();
     std::vector<uint32_t> sent_bool_share_vector(num_symbols), local_bool_share_vector(num_symbols);
-    std::vector<BooleanShares> bool_shares_vector(num_symbols);
+    
+    std::vector<std::future<void>> bool_shares_vector_futures;
+    bool_shares_vector_futures.reserve(num_symbols);
     for(int i = 0; i < num_symbols; ++i) {
-        bool_shares_vector[i] = share_value(my_value_vector[i]);
-        sent_bool_share_vector[i] = bool_shares_vector[i].s1;
-        local_bool_share_vector[i] = bool_shares_vector[i].s0;
+        bool_shares_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                BooleanShares bool_shares = share_value(my_value_vector[i]);
+                sent_bool_share_vector[i] = bool_shares.s1;
+                local_bool_share_vector[i] = bool_shares.s0;
+            })
+        );
     }
+    for(auto& future : bool_shares_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
     std::cout << "Client " << party_id << " : Generated the boolean shares" << std::endl;
 
@@ -96,9 +106,20 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
     // computing the initial results of equality test
     computation_start_time = std::chrono::high_resolution_clock::now();
     std::vector<uint32_t> equality_initial_result_vector(num_symbols);
+    
+    std::vector<std::future<void>> equality_initial_result_vector_futures;
+    equality_initial_result_vector_futures.reserve(num_symbols);
     for(int i = 0; i < num_symbols; ++i) {
-        equality_initial_result_vector[i] = equality_algorithm_.equality_initial(received_bool_share_vector[i], local_bool_share_vector[i]);
+        equality_initial_result_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                equality_initial_result_vector[i] = equality_algorithm_.equality_initial(received_bool_share_vector[i], local_bool_share_vector[i]);
+            })
+        );
     }
+    for(auto& future : equality_initial_result_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
     std::cout << "Client " << party_id << " : Generated the initial results of equality test" << std::endl;
 
@@ -147,24 +168,34 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
     
     // computing the additive shares
     computation_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<AdditiveShares> add_shares_vector(NUM_INTEREST);
-    std::vector<FieldVector> sent_add_shares(NUM_INTEREST), local_additive_shares(NUM_INTEREST);
-    for(int i = 0; i < NUM_INTEREST; ++i) {
-        FieldVector orignal_additive_shares = int_to_field_vector(my_value_vector[i]);
-        add_shares_vector[i] = share_field_vector(orignal_additive_shares);
-        local_additive_shares[i] = add_shares_vector[i].s0;
-        sent_add_shares[i] = add_shares_vector[i].s1;
+    std::vector<FieldVector> sent_add_share(num_interest), local_add_share(num_interest);
+
+    std::vector<std::future<void>> add_share_vector_futures;
+    add_share_vector_futures.reserve(num_interest);
+    for(int i = 0; i < num_interest; ++i) {
+        add_share_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                FieldVector add_field_vector = int_to_field_vector(my_value_vector[i]);
+                AdditiveShares add_shares = share_field_vector(add_field_vector);
+                local_add_share[i] = add_shares.s0;
+                sent_add_share[i] = add_shares.s1;
+            })
+        );
     }
+    for(auto& future : add_share_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
     std::cout << "Client " << party_id << " : Generated the additive shares" << std::endl;
 
 
     // sending and receiving the additive share with the other client
     communication_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<FieldVector> received_add_share(NUM_INTEREST);
+    std::vector<FieldVector> received_add_share(num_interest);
     received_add_share[0].resize(VECTOR_SIZE_BITS);
     if(party_id == 0) {
-        sent_bytes = send_field_vector_vector(client_sock, sent_add_shares);
+        sent_bytes = send_field_vector_vector(client_sock, sent_add_share);
         if(sent_bytes == 0) {
             return -1;
         }
@@ -182,7 +213,7 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
         }
         total_bytes_received_ += received_bytes;
 
-        sent_bytes = send_field_vector_vector(client_sock, sent_add_shares);
+        sent_bytes = send_field_vector_vector(client_sock, sent_add_share);
         if(sent_bytes == 0) {
             return -1;
         }
@@ -194,14 +225,24 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
 
     // computing the initial results of comparison algorithm
     computation_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<FieldVector> comparison_initial_result_vector(NUM_INTEREST);
-    for(int i = 0; i < NUM_INTEREST; ++i) {
-        if(party_id == 0) {
-            comparison_initial_result_vector[i] = comparison_algorithm_.comparison_initial0(local_additive_shares[i], received_add_share[i]);
-        }else {
-            comparison_initial_result_vector[i] = comparison_algorithm_.comparison_initial1(received_add_share[i], local_additive_shares[i]);
-        }
+    std::vector<FieldVector> comparison_initial_result_vector(num_interest);
+    std::vector<std::future<void>> comparison_initial_result_vector_futures;
+    comparison_initial_result_vector_futures.reserve(num_symbols);
+    for(int i = 0; i < num_interest; ++i) {
+        comparison_initial_result_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i, party_id] {
+                if(party_id == 0) {
+                    comparison_initial_result_vector[i] = comparison_algorithm_.comparison_initial0(local_add_share[i], received_add_share[i]);
+                }else {
+                    comparison_initial_result_vector[i] = comparison_algorithm_.comparison_initial1(received_add_share[i], local_add_share[i]);
+                }
+            })
+        );
     }
+    for(auto& future : comparison_initial_result_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
     std::cout << "Client " << party_id << " : Generated the initial results of minimum comparison" << std::endl;
 
@@ -218,7 +259,7 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
 
 
     // receiving the final result of comparison algorithm from the server
-    std::vector<uint8_t> comparison_final_result_vector(NUM_INTEREST); 
+    std::vector<uint8_t> comparison_final_result_vector(num_interest); 
     received_bytes = recv_bool_vector(server_sock, comparison_final_result_vector);
     if(received_bytes == 0) {
         return -1;
@@ -239,7 +280,7 @@ int ProtocolExecutorParty::execute_client_computation(int num_symbols, std::vect
 
 
 
-int ProtocolExecutorServer::execute_server_computation(const char* server_ip, int port, int num_symbols, TimingStats& stats) {
+int ProtocolExecutorServer::execute_server_computation(const char* server_ip, int port, int num_symbols, TimingStats& stats, int num_interest) {
     
     std::chrono::time_point total_start_time = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double, std::milli> socket_setup_duration(0);
@@ -317,10 +358,23 @@ int ProtocolExecutorServer::execute_server_computation(const char* server_ip, in
     std::chrono::time_point computation_start_time = std::chrono::high_resolution_clock::now();
     std::vector<uint32_t> euqality_initial_result_vector(num_symbols);
     std::vector<uint8_t> equality_final_result_vector(num_symbols);
+    
+    std::vector<std::future<void>> equality_final_result_vector_futures;
+    equality_final_result_vector_futures.reserve(num_symbols);
+
     for(int i = 0; i < num_symbols; ++i) {
-        euqality_initial_result_vector[i] = reconstruct_value(euqality_initial_result_vector0[i], euqality_initial_result_vector1[i]);
-        equality_final_result_vector[i] = equality_algorithm_.equality_final(euqality_initial_result_vector[i]);
+        equality_final_result_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                uint32_t reconstructed_val = reconstruct_value(euqality_initial_result_vector0[i], euqality_initial_result_vector1[i]);
+                equality_final_result_vector[i] = equality_algorithm_.equality_final(reconstructed_val);
+            })
+        );
     }
+
+    for(auto& future : equality_final_result_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
 
 
@@ -343,7 +397,7 @@ int ProtocolExecutorServer::execute_server_computation(const char* server_ip, in
 
 
     // receiving initial results of comparison algorithm from client0 and client1
-    std::vector<FieldVector> comparison_initial_result_vector0(NUM_INTEREST), comparison_initial_result_vector1(NUM_INTEREST);
+    std::vector<FieldVector> comparison_initial_result_vector0(num_interest), comparison_initial_result_vector1(num_interest);
     comparison_initial_result_vector0[0].resize(VECTOR_SIZE_BITS + 1);
     comparison_initial_result_vector1[0].resize(VECTOR_SIZE_BITS + 1);
     received_bytes = recv_field_vector_vector(client_sock0, comparison_initial_result_vector0);
@@ -364,12 +418,25 @@ int ProtocolExecutorServer::execute_server_computation(const char* server_ip, in
 
     // computing final results of comparison algorithm
     computation_start_time = std::chrono::high_resolution_clock::now();
-    std::vector<FieldVector> comparison_initial_result_vector(NUM_INTEREST);
-    std::vector<uint8_t> comparison_final_result_vector(NUM_INTEREST);
-    for(int i = 0; i < NUM_INTEREST; ++i) {
-        comparison_initial_result_vector[i] = reconstruct_field_vector(comparison_initial_result_vector0[i], comparison_initial_result_vector1[i]);
-        comparison_final_result_vector[i] = comparison_algorithm_.comparison_final(comparison_initial_result_vector[i]);
+    std::vector<FieldVector> comparison_initial_result_vector(num_interest);
+    std::vector<uint8_t> comparison_final_result_vector(num_interest);
+
+    std::vector<std::future<void>> comparison_final_result_vector_futures;
+    comparison_final_result_vector_futures.reserve(num_interest);
+
+    for(int i = 0; i < num_interest; ++i) {
+        comparison_final_result_vector_futures.emplace_back(
+            thread_pool_.enqueue([&, i] {
+                comparison_initial_result_vector[i] = reconstruct_field_vector(comparison_initial_result_vector0[i], comparison_initial_result_vector1[i]);
+                comparison_final_result_vector[i] = comparison_algorithm_.comparison_final(comparison_initial_result_vector[i]);
+            })
+        );
     }
+
+    for(auto& future : comparison_final_result_vector_futures) {
+        future.get();
+    }
+
     computation_duration += std::chrono::high_resolution_clock::now() - computation_start_time;
 
 
